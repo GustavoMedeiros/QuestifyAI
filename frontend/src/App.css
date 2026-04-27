@@ -1,0 +1,15 @@
+.App {
+    min-height: 100%;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+    background: #27272a;
+    border-radius: 3px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+}
